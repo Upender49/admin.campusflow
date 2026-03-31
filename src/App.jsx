@@ -4,7 +4,7 @@ import Layout from './components/Layout';
 import CollegeListPage from './pages/CollegeListPage';
 import CollegeDetailPage from './pages/CollegeDetailPage';
 import ProfilePage from './pages/ProfilePage';
-import CollegeRegistration from './pages/CollegeRegistration';
+
 import HelpPage from './pages/HelpPage';
 
 export default function App() {
@@ -16,7 +16,7 @@ export default function App() {
             <Route path="/" element={<CollegeListPage />} />
             <Route path="/colleges/:id" element={<CollegeDetailPage />} />
             <Route path="/profile" element={<ProfilePage />} />
-            <Route path="/college-registration" element={<CollegeRegistration />} />
+
             <Route path="/help" element={<HelpPage />} />
           </Routes>
         </Layout>

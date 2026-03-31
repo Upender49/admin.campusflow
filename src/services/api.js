@@ -27,7 +27,6 @@ export const getAdminLogs = () => api.get('/portal-admin/logs');
 // ─── HELP QUERIES ─────────────────────────────────────────────────────────────
 export const getHelpQueries = () => api.get('/help');
 
-// ─── PUBLIC APIS ──────────────────────────────────────────────────────────────
-export const registerCollege = (data) => api.post('/colleges/register', data);
 
 export default api;
+
